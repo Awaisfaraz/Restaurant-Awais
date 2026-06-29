@@ -1,0 +1,114 @@
+# ====================
+# LOGS
+# ====================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ====================
+# DEPENDENCIES
+# ====================
+node_modules
+**/node_modules
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ====================
+# BUILD OUTPUTS
+# ====================
+dist
+dist-ssr
+build
+.vercel
+out
+frontend/dist
+frontend/build
+backend/dist
+backend/build
+
+# ====================
+# ENVIRONMENT VARIABLES
+# ====================
+*.local
+*.env
+.env
+.env.local
+.env.production
+.env.development
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
+
+# ====================
+# BACKEND SPECIFIC
+# ====================
+backend/node_modules
+backend/uploads
+backend/temp
+backend/*.log
+
+# ====================
+# FRONTEND SPECIFIC
+# ====================
+frontend/node_modules
+frontend/dist
+frontend/build
+frontend/.vercel
+frontend/*.log
+
+# ====================
+# EDITOR DIRECTORIES
+# ====================
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ====================
+# OS FILES
+# ====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ====================
+# TEMPORARY FILES
+# ====================
+tmp
+temp
+*.tmp
+*.temp
+.cache
+.history
+
+# ====================
+# TESTING
+# ====================
+coverage
+.nyc_output
+*.test.js
+*.spec.js
+
+# ====================
+# MISC
+# ====================
+*.pem
+*.key
+*.crt
+*.tgz
+*.gz
